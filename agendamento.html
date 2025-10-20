@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="agendamento.css">
+    <title>Agendamento</title>
+</head>
+<body class="page-agendamento">
+    <main>
+        <div class="agendamento">
+            <img src="assets/logo 1.png" alt="Logo da Clínica [Medius]" id="logo-principal">
+            <h2>Agendamento</h2> 
+            <form action="" id="formAgendamento">
+                <label for="nome">Nome</label>
+                <input type="text" name="nome" id="nome" placeholder="Nome completo" required>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@dominio.com" required>
+                <label for="contato">Contato</label>
+                <input type="tel" id="contato" name="contato" placeholder="Ex:(99)99999-9999" required>
+                <label for="idade">Idade</label>
+                <input type="number" id="idade" name="idade" min="0" max="120" required>
+                <label for="data">Data da Consulta</label>
+                <input type="date" id="data" name="data" required>
+                <label for="horario">Horário</label>
+                <input type="time" id="horario" name="horario" required min="">
+                <label for="especialidade-select">Especialidade:</label>
+                <select id="especialidade-select" name="especialidade" required>
+                    <option value="cardiologia">Cardiologia</option>
+                    <option value="clinico-geral">Clínico Geral</option>
+                    <option value="dermatologia">Dermatologia</option>
+                    <option value="ginecolia">Ginecologia</option>
+                    <option value="odontologia">Odontologia</option>
+                    <option value="pediatria">Pediatria</option>
+                </select>
+                <label for="convenio">Conveniado:</label>
+                <input type="radio" name="convenio" id="sim" value="sim">Sim 
+                <input type="radio" name="convenio" id="não" value="não">Não
+                <label for="servicos-adicionais">Serviços Adicionais:</label>
+                <input type="checkbox" name="servico" id="exames" value="exames">Exames
+                <input type="checkbox" name="servico" id="receita-medica" value="receita-medica">Receita Médica
+                <input type="checkbox" name="servico" id="retorno" value="retorno">Retorno
+                <input type="checkbox" name="servico" id="teleconsulta" value="teleconsulta">Teleconsulta
+                <label for="sintomas">Sintomas relatados:</label>
+                <textarea id="sintomas" name="sintomas" placeholder="Descrição dos sintomas principais"> </textarea>
+                <label id="medico">Médico Responsável
+                  <select  class="medico" name="medico" required>
+                    <option value="draana">Dra. Ana</option>
+                    <option value="drjoao">Dr. João</option>
+                    <option value="drsilva">Dr. Silva</option>
+             
+                </select>
+
+
+                
+                <button type="submit" id="btnsalvar">Salvar Agendamento</button>
+            </form>
+        </div>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.agendamento{
+    width: 700px;
+    padding: 15px;
+    box-shadow: 0 8px 6px rgba(0,0,0,0.4);
+    border-radius: 5px;
+}
+
+body{
+    background-color: #183568;
+    background-position: center top 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+div{
+    background-color: white;
+}
+
+label{
+    display: block;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    color: #38393a;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="number"], input[type="date"], input[type="time"]{
+    width: 95%;
+    padding: 8px;
+    outline: none;
+    margin-top: 5px;
+    border: 1px solid rgb(71, 71, 71);
+    border-radius: 3px;
+}
+
+button{
+    display: block;
+    margin-top: 10px;
+    width: 100%;
+    padding: 8px;
+    background-color: #183568;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover{
+    background-color: #183568a3;
+    color: #183568;
+}
+
+h2{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: #38393a;
+    margin-bottom: 50px;
+}
+
+#logo-principal {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin-top: 160px;
+    margin-left: 213px;
+}
+
+

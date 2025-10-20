@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"> <!--conecta o css ao html-->
+    <title>Cadastro</title> <!--nome que aparece na aba da página-->
+</head>
+<body>
+    <main>
+        <div class="container"> <!--agrupa todos os elementos da página-->
+        <h1>Medius</h1>
+        <h3>Realizar Cadastro</h3>
+            <form action=""> <!--formulário-->
+                <label for="usuario">Usuário</label>
+                <input type="text" id="usuario">
+                <label for="password">Senha</label>
+                <input type="password" id="password">
+                <button type="button" id="btn" onclick="validarLogin(event)">Entrar</button>
+                <p id="mensagem-erro"></p>
+            </form>
+        </div>
+        <script src="main.js"></script>
+    </main>
+</body>
+</html>
